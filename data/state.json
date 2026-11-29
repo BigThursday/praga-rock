@@ -503,9 +503,11 @@
   "2026-12-23|groove it": "2026-11-02",
   "2026-12-23|v t marvin": "2026-11-25",
   "2026-12-26|nirvana revival prague": "2026-11-10",
+  "2026-12-27|judas priest revival": "2026-11-29",
   "2026-12-27|lubos pospisil": "2026-11-02",
   "2026-12-28|bsp": "2026-11-02",
   "2026-12-28|tomsbilly": "2026-11-25",
+  "2026-12-29|velvet underground revival band": "2026-11-29",
   "2026-12-31|bert friends": "2026-11-26",
   "2026-12-31|fuck that noise": "2026-11-02",
   "2026-12-31|fuck the noise": "2026-11-02",
@@ -871,7 +873,7 @@
  },
  "health": {
   "festivaly": {
-   "fails": 79,
+   "fails": 80,
    "warned": true
   },
   "futurum": {
@@ -887,7 +889,7 @@
    "warned": false
   },
   "klub007": {
-   "fails": 1,
+   "fails": 2,
    "warned": false
   },
   "lucerna": {
@@ -899,7 +901,7 @@
    "warned": false
   },
   "obscure": {
-   "fails": 29,
+   "fails": 30,
    "warned": true
   },
   "rockcafe": {
@@ -3425,6 +3427,10 @@
    "date": "2026-12-19",
    "first": "2026-11-10"
   },
+  "kdykam:110413": {
+   "date": "2026-12-27",
+   "first": "2026-11-29"
+  },
   "kdykam:112224": {
    "date": "2027-02-27",
    "first": "2026-11-02"
@@ -4136,6 +4142,14 @@
   "kdykam:142165": {
    "date": "2027-04-07",
    "first": "2026-11-26"
+  },
+  "kdykam:142332": {
+   "date": "2026-12-28",
+   "first": "2026-11-25"
+  },
+  "kdykam:142343": {
+   "date": "2026-12-29",
+   "first": "2026-11-29"
   },
   "kdykam:15946": {
    "date": "2026-11-21",
