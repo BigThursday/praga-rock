@@ -1050,6 +1050,13 @@
    "Punk"
   ]
  },
+ "ca hanova bulhar": {
+  "at": "2026-11-30",
+  "fans": 2544,
+  "tags": [
+   "Hip-Hop/Rap"
+  ]
+ },
  "calin": {
   "at": "2026-11-02",
   "fans": 6914,
@@ -5274,6 +5281,11 @@
    "Rock"
   ]
  },
+ "pre christmas rock at na slamniku": {
+  "at": "2026-11-30",
+  "fans": 0,
+  "tags": []
+ },
  "press play film fest": {
   "at": "2026-11-11",
   "fans": 0,
@@ -5300,6 +5312,16 @@
   "at": "2026-11-18",
   "fans": 0,
   "tags": []
+ },
+ "prong": {
+  "at": "2026-11-30",
+  "fans": 17533,
+  "tags": [
+   "thrash metal",
+   "groove metal",
+   "industrial metal",
+   "Metal"
+  ]
  },
  "prong open air praha": {
   "at": "2026-11-27",
