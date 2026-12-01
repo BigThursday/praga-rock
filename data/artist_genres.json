@@ -1240,6 +1240,11 @@
    "Pop"
   ]
  },
+ "cisarovy nove saty 2027": {
+  "at": "2026-12-01",
+  "fans": 0,
+  "tags": []
+ },
  "civilni obrana": {
   "at": "2026-11-02",
   "fans": 205,
@@ -1769,6 +1774,16 @@
    "alternative rock",
    "alternative",
    "Rock"
+  ]
+ },
+ "dream theater": {
+  "at": "2026-12-01",
+  "fans": 595244,
+  "tags": [
+   "progressive metal",
+   "metal",
+   "heavy metal",
+   "Metal"
   ]
  },
  "dream theater tribute show": {
@@ -3691,6 +3706,11 @@
    "Indie Pop"
   ]
  },
+ "letni scena musea kampa 2027": {
+  "at": "2026-12-01",
+  "fans": 0,
+  "tags": []
+ },
  "leto s monikou": {
   "at": "2026-11-02",
   "fans": 46,
@@ -4487,6 +4507,11 @@
    "Alternative"
   ]
  },
+ "music bar": {
+  "at": "2026-12-01",
+  "fans": 0,
+  "tags": []
+ },
  "mutanti hledaj vychodisko": {
   "at": "2026-11-02",
   "fans": 81,
@@ -4728,6 +4753,16 @@
    "Pop"
   ]
  },
+ "no turning back": {
+  "at": "2026-12-01",
+  "fans": 5809,
+  "tags": [
+   "hardcore punk",
+   "hardcore",
+   "metalcore",
+   "Alternative"
+  ]
+ },
  "noah gundersen": {
   "at": "2026-11-02",
   "fans": 12433,
@@ -4903,6 +4938,11 @@
  },
  "one vision of queen": {
   "at": "2026-11-17",
+  "fans": 0,
+  "tags": []
+ },
+ "one world prague 2027": {
+  "at": "2026-12-01",
   "fans": 0,
   "tags": []
  },
@@ -5550,6 +5590,11 @@
   "tags": [
    "Pop"
   ]
+ },
+ "reb beach fusion band": {
+  "at": "2026-12-01",
+  "fans": 0,
+  "tags": []
  },
  "red mic": {
   "at": "2026-11-19",
@@ -6642,6 +6687,16 @@
    "Spoken Word"
   ]
  },
+ "the brian jonestown massacre": {
+  "at": "2026-12-01",
+  "fans": 46854,
+  "tags": [
+   "neo-psychedelia",
+   "psychedelic rock",
+   "garage rock revival",
+   "Rock"
+  ]
+ },
  "the browning": {
   "at": "2026-11-02",
   "fans": 17337,
@@ -7451,6 +7506,13 @@
    "Punk"
   ]
  },
+ "vaclav havelka": {
+  "at": "2026-12-01",
+  "fans": 8,
+  "tags": [
+   "Alternative"
+  ]
+ },
  "vaclav noid barta": {
   "at": "2026-11-02",
   "fans": 704,
@@ -7684,6 +7746,11 @@
   "tags": [
    "Rock"
   ]
+ },
+ "vzpominka na marsyas": {
+  "at": "2026-12-01",
+  "fans": 0,
+  "tags": []
  },
  "walda gang": {
   "at": "2026-11-17",
