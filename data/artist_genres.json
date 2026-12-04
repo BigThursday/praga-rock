@@ -1112,6 +1112,16 @@
    "R&B/Soul"
   ]
  },
+ "carcass": {
+  "at": "2026-12-04",
+  "fans": 98338,
+  "tags": [
+   "grindcore",
+   "melodic death metal",
+   "death metal",
+   "Metal"
+  ]
+ },
  "carlos and his coyotes": {
   "at": "2026-11-24",
   "fans": 0,
@@ -1481,6 +1491,16 @@
   "at": "2026-12-02",
   "fans": 0,
   "tags": []
+ },
+ "dana": {
+  "at": "2026-12-04",
+  "fans": 50434,
+  "tags": [
+   "northern irish",
+   "uk",
+   "irish",
+   "Pop"
+  ]
  },
  "dark minimal project": {
   "at": "2026-11-02",
@@ -2181,7 +2201,7 @@
   ]
  },
  "festival socialniho umeni pripad pro socialku 2026": {
-  "at": "2026-11-04",
+  "at": "2026-12-04",
   "fans": 0,
   "tags": []
  },
@@ -2756,6 +2776,11 @@
  },
  "hlaskontrabas": {
   "at": "2026-12-03",
+  "fans": 0,
+  "tags": []
+ },
+ "hlyna": {
+  "at": "2026-12-04",
   "fans": 0,
   "tags": []
  },
@@ -3449,7 +3474,7 @@
   "tags": []
  },
  "king b s": {
-  "at": "2026-11-04",
+  "at": "2026-12-04",
   "fans": 0,
   "tags": []
  },
@@ -4339,6 +4364,15 @@
   "fans": 5573,
   "tags": [
    "Pop"
+  ]
+ },
+ "michal pavlicek": {
+  "at": "2026-12-04",
+  "fans": 419,
+  "tags": [
+   "blues rock",
+   "rock",
+   "Rock"
   ]
  },
  "mico": {
@@ -6439,6 +6473,13 @@
    "Metal"
   ]
  },
+ "splean": {
+  "at": "2026-12-04",
+  "fans": 9143,
+  "tags": [
+   "Pop"
+  ]
+ },
  "spolek pisnicka": {
   "at": "2026-11-19",
   "fans": 0,
@@ -7471,6 +7512,11 @@
    "rock",
    "Pop"
   ]
+ },
+ "turbopreachers": {
+  "at": "2026-12-04",
+  "fans": 0,
+  "tags": []
  },
  "twentythree": {
   "at": "2026-11-02",
