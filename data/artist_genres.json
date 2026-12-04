@@ -135,6 +135,13 @@
    "Pop"
   ]
  },
+ "adovany": {
+  "at": "2026-12-04",
+  "fans": 4,
+  "tags": [
+   "Rock"
+  ]
+ },
  "adult dvd": {
   "at": "2026-11-02",
   "fans": 844,
@@ -3552,6 +3559,13 @@
   "fans": 0,
   "tags": [
    "Pop"
+  ]
+ },
+ "komunal": {
+  "at": "2026-12-04",
+  "fans": 160,
+  "tags": [
+   "Rock"
   ]
  },
  "koncert tradicnich vanocnich songu": {
