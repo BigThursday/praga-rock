@@ -669,6 +669,7 @@
   "2027-02-19|giant rooks": "2026-11-02",
   "2027-02-19|janny richter": "2026-11-02",
   "2027-02-19|plexisovjanka": "2026-11-02",
+  "2027-02-19|vision days": "2026-12-05",
   "2027-02-20|dream state": "2026-11-02",
   "2027-02-20|king b s": "2026-11-04",
   "2027-02-20|sinkane": "2026-11-02",
@@ -924,7 +925,7 @@
  },
  "health": {
   "festivaly": {
-   "fails": 90,
+   "fails": 91,
    "warned": true
   },
   "futurum": {
@@ -940,7 +941,7 @@
    "warned": false
   },
   "klub007": {
-   "fails": 2,
+   "fails": 3,
    "warned": false
   },
   "lucerna": {
@@ -952,7 +953,7 @@
    "warned": false
   },
   "obscure": {
-   "fails": 40,
+   "fails": 41,
    "warned": true
   },
   "rockcafe": {
@@ -981,7 +982,10 @@
   "2026-12-11|soen|10": "2026-12-11",
   "2026-12-11|soen|7": "2026-12-11",
   "2026-12-12|no name|10": "2026-12-12",
-  "2026-12-13|bryan adams|10": "2026-12-13"
+  "2026-12-12|no name|7": "2026-12-12",
+  "2026-12-13|bryan adams|10": "2026-12-13",
+  "2026-12-15|petr kolar|10": "2026-12-15",
+  "2026-12-15|siamese|10": "2026-12-15"
  },
  "seen": {
   "festivaly:black-marble-cafe-v-lese-praha-2027": {
@@ -4355,6 +4359,10 @@
   "kdykam:144386": {
    "date": "2027-03-09",
    "first": "2026-12-04"
+  },
+  "kdykam:144520": {
+   "date": "2027-02-19",
+   "first": "2026-12-05"
   },
   "kdykam:15946": {
    "date": "2026-11-21",
