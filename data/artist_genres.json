@@ -241,6 +241,11 @@
    "Metal"
   ]
  },
+ "alltgaze": {
+  "at": "2026-12-05",
+  "fans": 0,
+  "tags": []
+ },
  "almost monday": {
   "at": "2026-11-02",
   "fans": 5051,
@@ -1668,6 +1673,13 @@
    "Metal"
   ]
  },
+ "deti deste": {
+  "at": "2026-12-05",
+  "fans": 6,
+  "tags": [
+   "Alternative"
+  ]
+ },
  "devil s house": {
   "at": "2026-12-02",
   "fans": 0,
@@ -2385,6 +2397,16 @@
    "death metal",
    "bolt thrower worship",
    "Death Metal/Black Metal"
+  ]
+ },
+ "fu manchu": {
+  "at": "2026-12-05",
+  "fans": 31412,
+  "tags": [
+   "stoner rock",
+   "rock",
+   "hard rock",
+   "Hard Rock"
   ]
  },
  "future palace": {
@@ -4060,6 +4082,15 @@
   "fans": 0,
   "tags": []
  },
+ "malthusian": {
+  "at": "2026-12-05",
+  "fans": 396,
+  "tags": [
+   "death metal",
+   "black metal",
+   "Metal"
+  ]
+ },
  "mammoth": {
   "at": "2026-11-02",
   "fans": 10014,
@@ -5642,6 +5673,11 @@
   "tags": [
    "Folk-Rock"
   ]
+ },
+ "qazaq indie": {
+  "at": "2026-12-05",
+  "fans": 0,
+  "tags": []
  },
  "queen relived philharmonic": {
   "at": "2026-12-02",
