@@ -690,6 +690,7 @@
   "2027-02-26|chief state": "2026-12-03",
   "2027-02-26|grim party prague edition ii": "2026-11-02",
   "2027-02-26|queen relived philharmonic": "2026-11-02",
+  "2027-02-26|the scares": "2026-12-06",
   "2027-02-27|diorama": "2026-11-02",
   "2027-02-27|ingrowing": "2026-11-02",
   "2027-02-27|mean messiah": "2026-11-02",
@@ -929,7 +930,7 @@
  },
  "health": {
   "festivaly": {
-   "fails": 93,
+   "fails": 94,
    "warned": true
   },
   "futurum": {
@@ -945,7 +946,7 @@
    "warned": false
   },
   "klub007": {
-   "fails": 1,
+   "fails": 2,
    "warned": false
   },
   "lucerna": {
@@ -957,7 +958,7 @@
    "warned": false
   },
   "obscure": {
-   "fails": 43,
+   "fails": 44,
    "warned": true
   },
   "rockcafe": {
@@ -977,6 +978,7 @@
   "2026-12-07|bolehlav|3": "2026-12-07",
   "2026-12-07|bolehlav|7": "2026-12-07",
   "2026-12-09|olympic|10": "2026-12-09",
+  "2026-12-09|olympic|3": "2026-12-09",
   "2026-12-09|olympic|7": "2026-12-09",
   "2026-12-10|bez obmezhen|10": "2026-12-10",
   "2026-12-10|bez obmezhen|7": "2026-12-10",
@@ -985,8 +987,10 @@
   "2026-12-12|no name|10": "2026-12-12",
   "2026-12-12|no name|7": "2026-12-12",
   "2026-12-13|bryan adams|10": "2026-12-13",
+  "2026-12-13|bryan adams|7": "2026-12-13",
   "2026-12-15|petr kolar|10": "2026-12-15",
-  "2026-12-15|siamese|10": "2026-12-15"
+  "2026-12-15|siamese|10": "2026-12-15",
+  "2026-12-16|vaclav noid barta|10": "2026-12-16"
  },
  "seen": {
   "festivaly:black-marble-cafe-v-lese-praha-2027": {
@@ -4372,6 +4376,10 @@
   "kdykam:144520": {
    "date": "2027-02-19",
    "first": "2026-12-05"
+  },
+  "kdykam:144751": {
+   "date": "2027-02-26",
+   "first": "2026-12-06"
   },
   "kdykam:15946": {
    "date": "2026-11-21",
