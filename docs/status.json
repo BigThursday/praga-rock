@@ -2,7 +2,7 @@
  "baseline": "2026-11-02",
  "sources": [
   {
-   "count": 1743,
+   "count": 1758,
    "name": "GoOut",
    "ok": true
   },
@@ -12,7 +12,7 @@
    "ok": false
   },
   {
-   "count": 285,
+   "count": 290,
    "name": "Songkick",
    "ok": true
   },
@@ -47,10 +47,10 @@
    "ok": true
   },
   {
-   "count": 137,
+   "count": 144,
    "name": "kdykam",
    "ok": true
   }
  ],
- "updated": "2026-12-07T03:32+01:00"
+ "updated": "2026-12-07T14:24+01:00"
 }
