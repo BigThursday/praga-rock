@@ -930,7 +930,7 @@
  },
  "health": {
   "festivaly": {
-   "fails": 95,
+   "fails": 96,
    "warned": true
   },
   "futurum": {
@@ -946,7 +946,7 @@
    "warned": false
   },
   "klub007": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   },
   "lucerna": {
@@ -954,11 +954,11 @@
    "warned": false
   },
   "modravopice": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   },
   "obscure": {
-   "fails": 45,
+   "fails": 46,
    "warned": true
   },
   "rockcafe": {
@@ -971,9 +971,6 @@
   }
  },
  "reminded": {
-  "2026-12-06|avatar|10": "2026-12-06",
-  "2026-12-06|avatar|3": "2026-12-06",
-  "2026-12-06|avatar|7": "2026-12-06",
   "2026-12-07|bolehlav|10": "2026-12-07",
   "2026-12-07|bolehlav|3": "2026-12-07",
   "2026-12-07|bolehlav|7": "2026-12-07",
