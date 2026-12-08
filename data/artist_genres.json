@@ -1377,6 +1377,11 @@
   "fans": 0,
   "tags": []
  },
+ "composers summit prague": {
+  "at": "2026-12-08",
+  "fans": 0,
+  "tags": []
+ },
  "concert of loboda": {
   "at": "2026-11-02",
   "tags": []
@@ -1620,6 +1625,13 @@
    "Rock"
   ]
  },
+ "deadpool": {
+  "at": "2026-12-08",
+  "fans": 521,
+  "tags": [
+   "Electronic"
+  ]
+ },
  "deary": {
   "at": "2026-11-02",
   "fans": 496,
@@ -1664,7 +1676,7 @@
   "tags": []
  },
  "depeche mode videoparty": {
-  "at": "2026-11-08",
+  "at": "2026-12-08",
   "fans": 0,
   "tags": []
  },
@@ -5851,6 +5863,13 @@
   "fans": 2900,
   "tags": [
    "Hip-Hop/Rap"
+  ]
+ },
+ "rejected": {
+  "at": "2026-12-08",
+  "fans": 306,
+  "tags": [
+   "Techno"
   ]
  },
  "renne dang": {
