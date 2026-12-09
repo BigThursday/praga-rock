@@ -2,7 +2,7 @@
  "baseline": "2026-11-02",
  "sources": [
   {
-   "count": 2201,
+   "count": 2179,
    "name": "GoOut",
    "ok": true
   },
@@ -12,7 +12,7 @@
    "ok": false
   },
   {
-   "count": 296,
+   "count": 295,
    "name": "Songkick",
    "ok": true
   },
@@ -32,12 +32,12 @@
    "ok": true
   },
   {
-   "count": 49,
+   "count": 48,
    "name": "Rock Café",
    "ok": true
   },
   {
-   "count": 35,
+   "count": 34,
    "name": "Klub 007",
    "ok": true
   },
@@ -52,5 +52,5 @@
    "ok": true
   }
  ],
- "updated": "2026-12-08T19:24+01:00"
+ "updated": "2026-12-09T06:44+01:00"
 }

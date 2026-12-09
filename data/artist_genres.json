@@ -1209,7 +1209,7 @@
   "tags": []
  },
  "cesky kytarovy orchestr": {
-  "at": "2026-11-09",
+  "at": "2026-12-09",
   "fans": 0,
   "tags": []
  },
@@ -2734,6 +2734,14 @@
   "fans": 29469,
   "tags": [
    "Electronic"
+  ]
+ },
+ "harlej": {
+  "at": "2026-12-09",
+  "fans": 6770,
+  "tags": [
+   "hard rock",
+   "Rock"
   ]
  },
  "harrison": {
