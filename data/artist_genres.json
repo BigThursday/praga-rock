@@ -84,6 +84,11 @@
    "Electronica"
   ]
  },
+ "acabdaytime 2 m3et 123": {
+  "at": "2026-12-09",
+  "fans": 0,
+  "tags": []
+ },
  "acid row": {
   "at": "2026-11-02",
   "fans": 79,
@@ -92,6 +97,13 @@
    "stoner rock",
    "grunge",
    "Metal"
+  ]
+ },
+ "adam durica": {
+  "at": "2026-12-09",
+  "fans": 6578,
+  "tags": [
+   "Pop"
   ]
  },
  "adam freeland": {
@@ -2083,6 +2095,16 @@
    "Rock"
   ]
  },
+ "elisa": {
+  "at": "2026-12-09",
+  "fans": 172393,
+  "tags": [
+   "pop",
+   "alternative rock",
+   "folk",
+   "Pop"
+  ]
+ },
  "ellende": {
   "at": "2026-11-24",
   "fans": 3780,
@@ -2275,6 +2297,11 @@
   "fans": 0,
   "tags": []
  },
+ "festival vasehrani 2027": {
+  "at": "2026-12-09",
+  "fans": 0,
+  "tags": []
+ },
  "festival xx stoleti": {
   "at": "2026-11-02",
   "fans": 0,
@@ -2438,6 +2465,13 @@
    "death metal",
    "bolt thrower worship",
    "Death Metal/Black Metal"
+  ]
+ },
+ "fru fru": {
+  "at": "2026-12-09",
+  "fans": 153,
+  "tags": [
+   "Pop"
   ]
  },
  "fu manchu": {
@@ -3363,6 +3397,13 @@
    "Alternative"
   ]
  },
+ "jiri korn": {
+  "at": "2026-12-09",
+  "fans": 1220,
+  "tags": [
+   "Pop"
+  ]
+ },
  "jiri schmitzer": {
   "at": "2026-11-02",
   "fans": 216,
@@ -4076,6 +4117,13 @@
   "fans": 0,
   "tags": []
  },
+ "love is noise": {
+  "at": "2026-12-09",
+  "fans": 568,
+  "tags": [
+   "Rock"
+  ]
+ },
  "loveshy": {
   "at": "2026-11-19",
   "fans": 904,
@@ -4155,6 +4203,16 @@
   "fans": 53,
   "tags": [
    "Worldwide"
+  ]
+ },
+ "magnolian": {
+  "at": "2026-12-09",
+  "fans": 746,
+  "tags": [
+   "folk",
+   "magnolian",
+   "mongolia",
+   "Indie Rock"
   ]
  },
  "majerovy brzdove tabulky": {
@@ -4768,6 +4826,16 @@
    "Alternative"
   ]
  },
+ "murderdolls": {
+  "at": "2026-12-09",
+  "fans": 41773,
+  "tags": [
+   "horror punk",
+   "horror metal",
+   "alternative metal",
+   "Hard Rock"
+  ]
+ },
  "music bar": {
   "at": "2026-12-01",
   "fans": 0,
@@ -4888,6 +4956,11 @@
   "tags": [
    "Alternative"
   ]
+ },
+ "neser posse": {
+  "at": "2026-12-09",
+  "fans": 0,
+  "tags": []
  },
  "nessa barrett": {
   "at": "2026-11-02",
@@ -5219,6 +5292,11 @@
   "fans": 0,
   "tags": []
  },
+ "onlyclarinets": {
+  "at": "2026-12-09",
+  "fans": 0,
+  "tags": []
+ },
  "onyx": {
   "at": "2026-11-18",
   "fans": 70574,
@@ -5445,6 +5523,13 @@
   "fans": 450,
   "tags": [
    "Pop"
+  ]
+ },
+ "petr linhart": {
+  "at": "2026-12-09",
+  "fans": 46,
+  "tags": [
+   "Folk-Rock"
   ]
  },
  "petr samsuk": {
