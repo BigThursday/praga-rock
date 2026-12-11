@@ -2,7 +2,7 @@
  "baseline": "2026-11-02",
  "sources": [
   {
-   "count": 2180,
+   "count": 2184,
    "name": "GoOut",
    "ok": true
   },
@@ -12,7 +12,7 @@
    "ok": false
   },
   {
-   "count": 297,
+   "count": 300,
    "name": "Songkick",
    "ok": true
   },
@@ -22,7 +22,7 @@
    "ok": false
   },
   {
-   "count": 30,
+   "count": 29,
    "name": "Futurum",
    "ok": true
   },
@@ -32,7 +32,7 @@
    "ok": true
   },
   {
-   "count": 50,
+   "count": 51,
    "name": "Rock Café",
    "ok": true
   },
@@ -47,10 +47,10 @@
    "ok": true
   },
   {
-   "count": 140,
+   "count": 141,
    "name": "kdykam",
    "ok": true
   }
  ],
- "updated": "2026-12-10T10:36+01:00"
+ "updated": "2026-12-11T06:52+01:00"
 }

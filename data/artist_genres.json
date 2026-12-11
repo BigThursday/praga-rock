@@ -2396,6 +2396,11 @@
   "fans": 0,
   "tags": []
  },
+ "fmx gladiator games 2027": {
+  "at": "2026-12-11",
+  "fans": 0,
+  "tags": []
+ },
  "forty": {
   "at": "2026-11-04",
   "fans": 125,
@@ -2876,6 +2881,11 @@
  },
  "henych 666": {
   "at": "2026-11-02",
+  "fans": 0,
+  "tags": []
+ },
+ "heroes of marvel": {
+  "at": "2026-12-11",
   "fans": 0,
   "tags": []
  },
@@ -4385,6 +4395,11 @@
    "Pop"
   ]
  },
+ "martin hruby s dph": {
+  "at": "2026-12-11",
+  "fans": 0,
+  "tags": []
+ },
  "martina partlova": {
   "at": "2026-11-02",
   "fans": 46,
@@ -4741,6 +4756,13 @@
    "funk",
    "czech",
    "Rock"
+  ]
+ },
+ "monodream": {
+  "at": "2026-12-11",
+  "fans": 39,
+  "tags": [
+   "Metal"
   ]
  },
  "moon walker": {
@@ -5518,11 +5540,24 @@
   "fans": 0,
   "tags": []
  },
+ "perlit": {
+  "at": "2026-12-11",
+  "fans": 0,
+  "tags": []
+ },
  "peter bence": {
   "at": "2026-11-17",
   "fans": 8507,
   "tags": [
    "Classical Crossover"
+  ]
+ },
+ "peter nagy": {
+  "at": "2026-12-11",
+  "fans": 2425,
+  "tags": [
+   "classical",
+   "Pop"
   ]
  },
  "petr kolar": {
@@ -7023,6 +7058,13 @@
    "Instrumental"
   ]
  },
+ "tamara": {
+  "at": "2026-12-11",
+  "fans": 9159,
+  "tags": [
+   "Pop Latino"
+  ]
+ },
  "tasheeno": {
   "at": "2026-11-02",
   "fans": 106,
@@ -7368,6 +7410,11 @@
    "Punk"
   ]
  },
+ "the papper jack": {
+  "at": "2026-12-11",
+  "fans": 0,
+  "tags": []
+ },
  "the pineapple thief": {
   "at": "2026-11-02",
   "fans": 26543,
@@ -7450,6 +7497,13 @@
   "fans": 120,
   "tags": [
    "Pop Punk"
+  ]
+ },
+ "the silver spoons": {
+  "at": "2026-12-11",
+  "fans": 129,
+  "tags": [
+   "Indie Pop"
   ]
  },
  "the stopray ultravison sixty": {
@@ -7666,6 +7720,13 @@
  "tito": {
   "at": "2026-11-02",
   "fans": 39,
+  "tags": [
+   "Hip-Hop/Rap"
+  ]
+ },
+ "tmq": {
+  "at": "2026-12-11",
+  "fans": 0,
   "tags": [
    "Hip-Hop/Rap"
   ]
