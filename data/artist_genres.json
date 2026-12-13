@@ -1907,6 +1907,15 @@
    "Metal"
   ]
  },
+ "draugveil": {
+  "at": "2026-12-13",
+  "fans": 424,
+  "tags": [
+   "metal",
+   "black metal",
+   "Death Metal/Black Metal"
+  ]
+ },
  "dream state": {
   "at": "2026-11-02",
   "fans": 4916,
@@ -8116,7 +8125,7 @@
   ]
  },
  "vanocni koncert coloreton": {
-  "at": "2026-11-13",
+  "at": "2026-12-13",
   "fans": 0,
   "tags": []
  },
