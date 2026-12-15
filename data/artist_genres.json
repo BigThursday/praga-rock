@@ -715,6 +715,11 @@
    "Indie Pop"
   ]
  },
+ "beer clash live": {
+  "at": "2026-12-15",
+  "fans": 0,
+  "tags": []
+ },
  "ben camden": {
   "at": "2026-11-02",
   "fans": 195,
@@ -1352,6 +1357,13 @@
   "fans": 216,
   "tags": [
    "Classical Crossover"
+  ]
+ },
+ "closing party": {
+  "at": "2026-12-15",
+  "fans": 0,
+  "tags": [
+   "Punk"
   ]
  },
  "cloudy june": {
@@ -3554,6 +3566,13 @@
    "Rock"
   ]
  },
+ "kader tarhanine": {
+  "at": "2026-12-15",
+  "fans": 875,
+  "tags": [
+   "Worldwide"
+  ]
+ },
  "kafka band": {
   "at": "2026-11-02",
   "fans": 292,
@@ -4003,6 +4022,13 @@
   "fans": 267,
   "tags": [
    "Rock"
+  ]
+ },
+ "lelee": {
+  "at": "2026-12-15",
+  "fans": 84,
+  "tags": [
+   "Hip-Hop/Rap"
   ]
  },
  "lenka dusilova": {
@@ -4701,6 +4727,11 @@
    "pop punk",
    "Pop"
   ]
+ },
+ "mid party": {
+  "at": "2026-12-15",
+  "fans": 0,
+  "tags": []
  },
  "midi lidi": {
   "at": "2026-11-02",
@@ -5487,6 +5518,11 @@
  },
  "oskar petr 75": {
   "at": "2026-12-02",
+  "fans": 0,
+  "tags": []
+ },
+ "oslava zimniho slunovratu": {
+  "at": "2026-12-15",
   "fans": 0,
   "tags": []
  },
@@ -6921,6 +6957,11 @@
    "Metal"
   ]
  },
+ "spitfire company antiwords": {
+  "at": "2026-12-15",
+  "fans": 0,
+  "tags": []
+ },
  "splean": {
   "at": "2026-12-04",
   "fans": 9143,
@@ -7935,6 +7976,16 @@
    "Rock"
   ]
  },
+ "traktor": {
+  "at": "2026-12-15",
+  "fans": 1807,
+  "tags": [
+   "alternative",
+   "desert rock",
+   "fuzz",
+   "Rock"
+  ]
+ },
  "transmission the sound of joy division": {
   "at": "2026-12-02",
   "fans": 0,
@@ -8227,6 +8278,13 @@
    "electronic",
    "uk",
    "Jungle/Drum'n'bass"
+  ]
+ },
+ "veprove komety": {
+  "at": "2026-12-15",
+  "fans": 17,
+  "tags": [
+   "R&B/Soul"
   ]
  },
  "verkauf musique": {
