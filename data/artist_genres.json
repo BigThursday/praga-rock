@@ -34,6 +34,13 @@
    "Hip-Hop/Rap"
   ]
  },
+ "2hot2play": {
+  "at": "2026-12-16",
+  "fans": 788,
+  "tags": [
+   "Dance"
+  ]
+ },
  "36 gvpfest": {
   "at": "2026-11-24",
   "fans": 0,
@@ -1740,6 +1747,15 @@
   "fans": 0,
   "tags": []
  },
+ "desmod": {
+  "at": "2026-12-16",
+  "fans": 11119,
+  "tags": [
+   "slovak",
+   "rock",
+   "Pop"
+  ]
+ },
  "despised icon": {
   "at": "2026-11-02",
   "fans": 22174,
@@ -1784,6 +1800,16 @@
    "vocal jazz",
    "canadian",
    "Jazz"
+  ]
+ },
+ "die antwoord": {
+  "at": "2026-12-16",
+  "fans": 470698,
+  "tags": [
+   "hip hop",
+   "hiphop",
+   "pop rap",
+   "Electronic"
   ]
  },
  "digital carbs": {
@@ -3978,6 +4004,13 @@
    "Punk"
   ]
  },
+ "lansdowne": {
+  "at": "2026-12-16",
+  "fans": 4061,
+  "tags": [
+   "Rock"
+  ]
+ },
  "lanugo": {
   "at": "2026-11-02",
   "fans": 368,
@@ -4526,6 +4559,11 @@
    "Electronic"
   ]
  },
+ "matko bozi": {
+  "at": "2026-12-16",
+  "fans": 0,
+  "tags": []
+ },
  "matt nash": {
   "at": "2026-12-14",
   "fans": 4769,
@@ -4645,6 +4683,11 @@
    "konstanz",
    "Alternative"
   ]
+ },
+ "metal jizak": {
+  "at": "2026-12-16",
+  "fans": 0,
+  "tags": []
  },
  "metal ritual ii": {
   "at": "2026-11-24",
@@ -5486,7 +5529,7 @@
   ]
  },
  "orfanik orchestra": {
-  "at": "2026-11-16",
+  "at": "2026-12-16",
   "fans": 0,
   "tags": []
  },
@@ -5876,6 +5919,11 @@
  },
  "prague gala": {
   "at": "2026-12-02",
+  "fans": 0,
+  "tags": []
+ },
+ "prague open air 2027": {
+  "at": "2026-12-16",
   "fans": 0,
   "tags": []
  },
@@ -6680,6 +6728,13 @@
   "fans": 6,
   "tags": [
    "Hip-Hop/Rap"
+  ]
+ },
+ "shonen knife": {
+  "at": "2026-12-16",
+  "fans": 3605,
+  "tags": [
+   "Rock"
   ]
  },
  "sifon": {
