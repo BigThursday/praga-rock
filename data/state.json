@@ -1015,7 +1015,7 @@
  },
  "health": {
   "festivaly": {
-   "fails": 112,
+   "fails": 113,
    "warned": true
   },
   "futurum": {
@@ -1031,7 +1031,7 @@
    "warned": false
   },
   "klub007": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   },
   "lucerna": {
@@ -1043,7 +1043,7 @@
    "warned": false
   },
   "obscure": {
-   "fails": 62,
+   "fails": 63,
    "warned": true
   },
   "rockcafe": {
@@ -4795,6 +4795,18 @@
   "kdykam:147361": {
    "date": "2027-02-04",
    "first": "2026-11-02"
+  },
+  "kdykam:147510": {
+   "date": "2026-12-31",
+   "first": "2026-11-18"
+  },
+  "kdykam:147598": {
+   "date": "2027-05-05",
+   "first": "2026-12-16"
+  },
+  "kdykam:147603": {
+   "date": "2027-06-09",
+   "first": "2026-12-09"
   },
   "kdykam:15946": {
    "date": "2026-11-21",
