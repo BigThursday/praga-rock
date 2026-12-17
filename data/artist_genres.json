@@ -7432,6 +7432,11 @@
    "Rock"
   ]
  },
+ "the andy timmons band": {
+  "at": "2026-12-17",
+  "fans": 0,
+  "tags": []
+ },
  "the australian pink floyd show": {
   "at": "2026-11-02",
   "fans": 22377,
@@ -8544,6 +8549,13 @@
    "Pop"
   ]
  },
+ "vojtaano": {
+  "at": "2026-12-17",
+  "fans": 297,
+  "tags": [
+   "Pop"
+  ]
+ },
  "vojtech dyk": {
   "at": "2026-11-17",
   "fans": 932,
@@ -8894,6 +8906,13 @@
   "fans": 179,
   "tags": [
    "Rock"
+  ]
+ },
+ "zpevacci sokolov": {
+  "at": "2026-12-17",
+  "fans": 0,
+  "tags": [
+   "Punk"
   ]
  },
  "zrni": {
