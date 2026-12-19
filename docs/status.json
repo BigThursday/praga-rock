@@ -2,7 +2,7 @@
  "baseline": "2026-11-02",
  "sources": [
   {
-   "count": 2268,
+   "count": 2267,
    "name": "GoOut",
    "ok": true
   },
@@ -27,7 +27,7 @@
    "ok": true
   },
   {
-   "count": 54,
+   "count": 53,
    "name": "Lucerna Music Bar",
    "ok": true
   },
@@ -37,7 +37,7 @@
    "ok": true
   },
   {
-   "count": 33,
+   "count": 32,
    "name": "Klub 007",
    "ok": true
   },
@@ -47,10 +47,10 @@
    "ok": true
   },
   {
-   "count": 131,
+   "count": 125,
    "name": "kdykam",
    "ok": true
   }
  ],
- "updated": "2026-12-19T18:04+01:00"
+ "updated": "2026-12-19T22:17+01:00"
 }
