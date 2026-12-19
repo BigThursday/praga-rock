@@ -2,7 +2,7 @@
  "baseline": "2026-11-02",
  "sources": [
   {
-   "count": 2295,
+   "count": 2266,
    "name": "GoOut",
    "ok": true
   },
@@ -12,7 +12,7 @@
    "ok": false
   },
   {
-   "count": 306,
+   "count": 303,
    "name": "Songkick",
    "ok": true
   },
@@ -22,35 +22,35 @@
    "ok": false
   },
   {
-   "count": 25,
+   "count": 24,
    "name": "Futurum",
    "ok": true
   },
   {
-   "count": 55,
+   "count": 54,
    "name": "Lucerna Music Bar",
    "ok": true
   },
   {
-   "count": 50,
+   "count": 49,
    "name": "Rock Café",
    "ok": true
   },
   {
-   "count": 0,
+   "count": 33,
    "name": "Klub 007",
-   "ok": false
+   "ok": true
   },
   {
-   "count": 13,
+   "count": 12,
    "name": "Modrá Vopice",
    "ok": true
   },
   {
-   "count": 129,
+   "count": 131,
    "name": "kdykam",
    "ok": true
   }
  ],
- "updated": "2026-12-18T22:58+01:00"
+ "updated": "2026-12-19T06:11+01:00"
 }
