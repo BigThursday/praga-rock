@@ -740,6 +740,7 @@
   "2027-03-06|elisa": "2026-12-09",
   "2027-03-06|h blockx": "2026-11-02",
   "2027-03-06|movements": "2026-11-02",
+  "2027-03-06|rozpor": "2026-12-20",
   "2027-03-07|daisychain": "2026-11-07",
   "2027-03-07|indigo": "2026-12-11",
   "2027-03-07|jules": "2026-11-11",
@@ -1013,7 +1014,7 @@
  },
  "health": {
   "festivaly": {
-   "fails": 125,
+   "fails": 126,
    "warned": true
   },
   "futurum": {
@@ -1037,11 +1038,11 @@
    "warned": false
   },
   "modravopice": {
-   "fails": 1,
+   "fails": 2,
    "warned": false
   },
   "obscure": {
-   "fails": 75,
+   "fails": 76,
    "warned": true
   },
   "rockcafe": {
@@ -5522,6 +5523,10 @@
   "klub007:4024-2027-04-14": {
    "date": "2027-04-14",
    "first": "2026-12-16"
+  },
+  "klub007:4026-2027-03-06": {
+   "date": "2027-03-06",
+   "first": "2026-12-20"
   },
   "lucerna:acid-row-15-let": {
    "date": "2027-01-28",
