@@ -688,6 +688,7 @@
   "2027-02-18|dethroned": "2026-11-02",
   "2027-02-18|innersphere": "2026-11-02",
   "2027-02-18|more": "2026-11-02",
+  "2027-02-18|nuummite": "2026-12-20",
   "2027-02-19|cian downing": "2026-11-02",
   "2027-02-19|dana": "2026-12-04",
   "2027-02-19|giant rooks": "2026-11-02",
@@ -1014,7 +1015,7 @@
  },
  "health": {
   "festivaly": {
-   "fails": 126,
+   "fails": 127,
    "warned": true
   },
   "futurum": {
@@ -1038,11 +1039,11 @@
    "warned": false
   },
   "modravopice": {
-   "fails": 2,
+   "fails": 0,
    "warned": false
   },
   "obscure": {
-   "fails": 76,
+   "fails": 77,
    "warned": true
   },
   "rockcafe": {
@@ -7486,6 +7487,10 @@
   },
   "songkick:43586456": {
    "date": "2027-12-16",
+   "first": "2026-12-20"
+  },
+  "songkick:43586945": {
+   "date": "2027-02-18",
    "first": "2026-12-20"
   }
  }
