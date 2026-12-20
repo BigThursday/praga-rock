@@ -526,6 +526,7 @@
   "2026-12-31|fuck that noise": "2026-11-02",
   "2026-12-31|fuck the noise": "2026-11-02",
   "2026-12-31|ivan hlas trio": "2026-11-02",
+  "2026-12-31|new year s eve metal night vol 13": "2026-11-18",
   "2026-12-31|professor": "2026-11-10",
   "2026-12-31|silvester metal night vol 13": "2026-11-18",
   "2026-12-31|silvestr": "2026-11-17",
@@ -1005,13 +1006,14 @@
   "2027-12-11|team": "2026-11-02",
   "2027-12-12|dymytry": "2026-11-29",
   "2027-12-12|till lindemann": "2026-11-02",
+  "2027-12-16|vypsana fixa": "2026-12-20",
   "2028-01-22|traktor": "2026-12-15",
   "2028-02-28|radecek": "2026-11-02",
   "2028-06-02|krystof": "2026-12-07"
  },
  "health": {
   "festivaly": {
-   "fails": 124,
+   "fails": 125,
    "warned": true
   },
   "futurum": {
@@ -1035,11 +1037,11 @@
    "warned": false
   },
   "modravopice": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   },
   "obscure": {
-   "fails": 74,
+   "fails": 75,
    "warned": true
   },
   "rockcafe": {
@@ -7476,6 +7478,10 @@
   "songkick:43584868": {
    "date": "2027-04-10",
    "first": "2026-12-16"
+  },
+  "songkick:43586456": {
+   "date": "2027-12-16",
+   "first": "2026-12-20"
   }
  }
 }

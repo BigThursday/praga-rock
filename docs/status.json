@@ -12,7 +12,7 @@
    "ok": false
   },
   {
-   "count": 304,
+   "count": 305,
    "name": "Songkick",
    "ok": true
   },
@@ -42,9 +42,9 @@
    "ok": true
   },
   {
-   "count": 11,
+   "count": 0,
    "name": "Modrá Vopice",
-   "ok": true
+   "ok": false
   },
   {
    "count": 131,
@@ -52,5 +52,5 @@
    "ok": true
   }
  ],
- "updated": "2026-12-20T05:59+01:00"
+ "updated": "2026-12-20T13:15+01:00"
 }
