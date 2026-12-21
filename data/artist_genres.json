@@ -7041,7 +7041,7 @@
   ]
  },
  "slobodna psychoza": {
-  "at": "2026-11-21",
+  "at": "2026-12-21",
   "fans": 0,
   "tags": []
  },
@@ -7141,6 +7141,11 @@
    "pop punk",
    "Rock"
   ]
+ },
+ "spectaculare": {
+  "at": "2026-12-21",
+  "fans": 0,
+  "tags": []
  },
  "spektrum": {
   "at": "2026-11-23",
@@ -8849,6 +8854,15 @@
    "Hard Rock"
   ]
  },
+ "wohnout": {
+  "at": "2026-12-21",
+  "fans": 13566,
+  "tags": [
+   "rock",
+   "pop rock",
+   "Pop"
+  ]
+ },
  "wolf parade": {
   "at": "2026-11-10",
   "fans": 10918,
@@ -8954,6 +8968,13 @@
   "fans": 310,
   "tags": [
    "Jazz"
+  ]
+ },
+ "zandome": {
+  "at": "2026-12-21",
+  "fans": 15,
+  "tags": [
+   "Alternative"
   ]
  },
  "zavis": {
