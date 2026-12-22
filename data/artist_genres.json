@@ -773,6 +773,13 @@
   "fans": 0,
   "tags": []
  },
+ "berg orchestra": {
+  "at": "2026-12-22",
+  "fans": 1,
+  "tags": [
+   "Classical"
+  ]
+ },
  "bernth": {
   "at": "2026-11-02",
   "fans": 4354,
@@ -1635,6 +1642,13 @@
   "fans": 0,
   "tags": []
  },
+ "dan kohout": {
+  "at": "2026-12-22",
+  "fans": 0,
+  "tags": [
+   "Metal"
+  ]
+ },
  "dana": {
   "at": "2026-12-04",
   "fans": 50434,
@@ -1644,6 +1658,11 @@
    "irish",
    "Pop"
   ]
+ },
+ "daniel fikejz combo fh": {
+  "at": "2026-12-22",
+  "fans": 0,
+  "tags": []
  },
  "dark minimal project": {
   "at": "2026-11-02",
@@ -2913,6 +2932,16 @@
    "Pop"
   ]
  },
+ "hakka muggies": {
+  "at": "2026-12-22",
+  "fans": 2,
+  "tags": [
+   "folk",
+   "punk",
+   "celtic",
+   "Folk"
+  ]
+ },
  "half me": {
   "at": "2026-11-02",
   "fans": 1503,
@@ -3284,6 +3313,13 @@
    "brutal death metal",
    "deathcore",
    "Metal"
+  ]
+ },
+ "inkoust pana boucka": {
+  "at": "2026-12-22",
+  "fans": 10,
+  "tags": [
+   "Punk"
   ]
  },
  "insania": {
@@ -6110,6 +6146,13 @@
   "fans": 0,
   "tags": []
  },
+ "precedens": {
+  "at": "2026-12-22",
+  "fans": 248,
+  "tags": [
+   "Rock"
+  ]
+ },
  "press play film fest": {
   "at": "2026-11-11",
   "fans": 0,
@@ -6763,6 +6806,13 @@
   "at": "2026-12-08",
   "fans": 0,
   "tags": []
+ },
+ "schodiste": {
+  "at": "2026-12-22",
+  "fans": 60,
+  "tags": [
+   "Alternative"
+  ]
  },
  "scorpions": {
   "at": "2026-11-02",
