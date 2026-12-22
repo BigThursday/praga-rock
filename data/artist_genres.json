@@ -707,6 +707,11 @@
   "fans": 0,
   "tags": []
  },
+ "bazaar festival 2027": {
+  "at": "2026-12-22",
+  "fans": 0,
+  "tags": []
+ },
  "bbp podzemni orchestr": {
   "at": "2026-11-02",
   "fans": 1,
@@ -1086,6 +1091,13 @@
    "sophisti-pop",
    "pop rock",
    "Electronic"
+  ]
+ },
+ "brookie borbet": {
+  "at": "2026-12-22",
+  "fans": 1,
+  "tags": [
+   "Pop"
   ]
  },
  "brujeria": {
