@@ -4102,7 +4102,7 @@
   ]
  },
  "labuti jezero": {
-  "at": "2026-11-23",
+  "at": "2026-12-23",
   "fans": 0,
   "tags": []
  },
@@ -5165,6 +5165,13 @@
    "Hard Rock"
   ]
  },
+ "mururoa attack": {
+  "at": "2026-12-23",
+  "fans": 0,
+  "tags": [
+   "punk"
+  ]
+ },
  "music bar": {
   "at": "2026-12-01",
   "fans": 0,
@@ -5367,9 +5374,11 @@
   ]
  },
  "nicholas roy arthofer": {
-  "at": "2026-11-23",
+  "at": "2026-12-23",
   "fans": 0,
-  "tags": []
+  "tags": [
+   "Fusion"
+  ]
  },
  "nickelback": {
   "at": "2026-11-02",
