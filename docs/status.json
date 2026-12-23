@@ -2,7 +2,7 @@
  "baseline": "2026-11-02",
  "sources": [
   {
-   "count": 2194,
+   "count": 2200,
    "name": "GoOut",
    "ok": true
   },
@@ -42,15 +42,15 @@
    "ok": true
   },
   {
-   "count": 12,
+   "count": 0,
    "name": "Modrá Vopice",
-   "ok": true
+   "ok": false
   },
   {
-   "count": 133,
+   "count": 132,
    "name": "kdykam",
    "ok": true
   }
  ],
- "updated": "2026-12-23T10:58+01:00"
+ "updated": "2026-12-23T19:59+01:00"
 }
