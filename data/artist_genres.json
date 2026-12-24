@@ -619,6 +619,7 @@
  },
  "august31": {
   "at": "2026-12-23",
+  "fans": 0,
   "tags": [
    "Neo-Soul"
   ]
@@ -1454,6 +1455,7 @@
  },
  "cold meat party": {
   "at": "2026-12-23",
+  "fans": 7,
   "tags": [
    "Alternative"
   ]
@@ -3016,7 +3018,7 @@
   ]
  },
  "haunebu zwei": {
-  "at": "2026-11-24",
+  "at": "2026-12-24",
   "fans": 0,
   "tags": []
  },
@@ -4838,7 +4840,7 @@
   "tags": []
  },
  "metal ritual ii": {
-  "at": "2026-11-24",
+  "at": "2026-12-24",
   "fans": 0,
   "tags": []
  },
@@ -8916,6 +8918,7 @@
  },
  "winter oi is coming": {
   "at": "2026-12-23",
+  "fans": 0,
   "tags": []
  },
  "winter requiem": {
