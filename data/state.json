@@ -992,7 +992,7 @@
  },
  "health": {
   "festivaly": {
-   "fails": 136,
+   "fails": 137,
    "warned": true
   },
   "futurum": {
@@ -1008,7 +1008,7 @@
    "warned": false
   },
   "klub007": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   },
   "lucerna": {
@@ -1020,7 +1020,7 @@
    "warned": false
   },
   "obscure": {
-   "fails": 86,
+   "fails": 87,
    "warned": true
   },
   "rockcafe": {
