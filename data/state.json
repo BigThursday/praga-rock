@@ -462,6 +462,7 @@
   "2026-12-23|music bar": "2026-12-01",
   "2026-12-23|v t marvin": "2026-11-25",
   "2026-12-25|christ mosh beast": "2026-12-03",
+  "2026-12-25|mindwork": "2026-12-03",
   "2026-12-25|music bar": "2026-12-01",
   "2026-12-26|music bar": "2026-12-01",
   "2026-12-26|nirvana revival prague": "2026-11-10",
@@ -988,7 +989,7 @@
  },
  "health": {
   "festivaly": {
-   "fails": 139,
+   "fails": 140,
    "warned": true
   },
   "futurum": {
@@ -1016,7 +1017,7 @@
    "warned": false
   },
   "obscure": {
-   "fails": 89,
+   "fails": 90,
    "warned": true
   },
   "rockcafe": {
@@ -4749,6 +4750,10 @@
   "kdykam:148879": {
    "date": "2027-02-10",
    "first": "2026-11-02"
+  },
+  "kdykam:149135": {
+   "date": "2026-12-25",
+   "first": "2026-12-03"
   },
   "kdykam:15946": {
    "date": "2026-11-21",
