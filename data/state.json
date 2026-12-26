@@ -984,7 +984,7 @@
  },
  "health": {
   "festivaly": {
-   "fails": 143,
+   "fails": 144,
    "warned": true
   },
   "futurum": {
@@ -1000,7 +1000,7 @@
    "warned": false
   },
   "klub007": {
-   "fails": 1,
+   "fails": 0,
    "warned": false
   },
   "lucerna": {
@@ -1008,11 +1008,11 @@
    "warned": false
   },
   "modravopice": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   },
   "obscure": {
-   "fails": 93,
+   "fails": 94,
    "warned": true
   },
   "rockcafe": {
