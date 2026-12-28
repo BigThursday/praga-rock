@@ -911,6 +911,7 @@
   "2027-06-08|roger waters": "2026-11-02",
   "2027-06-09|murderdolls": "2026-12-09",
   "2027-06-09|scorpions": "2026-11-02",
+  "2027-06-11|metal ritual ii": "2026-11-24",
   "2027-06-11|rasmane": "2026-11-24",
   "2027-06-12|mirai": "2026-11-02",
   "2027-06-16|fu manchu": "2026-12-05",
@@ -971,7 +972,7 @@
  },
  "health": {
   "festivaly": {
-   "fails": 150,
+   "fails": 151,
    "warned": true
   },
   "futurum": {
@@ -983,7 +984,7 @@
    "warned": false
   },
   "kdykam": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   },
   "klub007": {
@@ -999,7 +1000,7 @@
    "warned": false
   },
   "obscure": {
-   "fails": 100,
+   "fails": 101,
    "warned": true
   },
   "rockcafe": {
