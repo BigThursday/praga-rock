@@ -2,7 +2,7 @@
  "baseline": "2026-11-02",
  "sources": [
   {
-   "count": 2112,
+   "count": 2096,
    "name": "GoOut",
    "ok": true
   },
@@ -12,7 +12,7 @@
    "ok": false
   },
   {
-   "count": 309,
+   "count": 310,
    "name": "Songkick",
    "ok": true
   },
@@ -27,12 +27,12 @@
    "ok": true
   },
   {
-   "count": 51,
+   "count": 53,
    "name": "Lucerna Music Bar",
    "ok": true
   },
   {
-   "count": 45,
+   "count": 44,
    "name": "Rock Café",
    "ok": true
   },
@@ -52,5 +52,5 @@
    "ok": false
   }
  ],
- "updated": "2026-12-29T18:15+01:00"
+ "updated": "2026-12-30T00:37+01:00"
 }
