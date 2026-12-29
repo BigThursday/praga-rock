@@ -193,6 +193,11 @@
   "fans": 0,
   "tags": []
  },
+ "alej music fest vol 21": {
+  "at": "2026-12-29",
+  "fans": 0,
+  "tags": []
+ },
  "ales brichta project": {
   "at": "2026-11-02",
   "fans": 52,
@@ -909,6 +914,16 @@
    "Electronic"
   ]
  },
+ "black night sorceries festival mmxxvi": {
+  "at": "2026-12-29",
+  "fans": 0,
+  "tags": []
+ },
+ "black night sorceries mmxxvii": {
+  "at": "2026-12-29",
+  "fans": 0,
+  "tags": []
+ },
  "black sea dahu": {
   "at": "2026-11-02",
   "fans": 12285,
@@ -1073,6 +1088,13 @@
    "Alternative"
   ]
  },
+ "brass avenue": {
+  "at": "2026-12-29",
+  "fans": 17,
+  "tags": [
+   "Worldwide"
+  ]
+ },
  "brastr s kolektiv divadlo": {
   "at": "2026-12-02",
   "fans": 0,
@@ -1185,6 +1207,13 @@
   "fans": 2544,
   "tags": [
    "Hip-Hop/Rap"
+  ]
+ },
+ "cad": {
+  "at": "2026-12-29",
+  "fans": 248,
+  "tags": [
+   "Metal"
   ]
  },
  "calin": {
@@ -8270,6 +8299,13 @@
    "Pop"
   ]
  },
+ "tomas liska": {
+  "at": "2026-12-29",
+  "fans": 57,
+  "tags": [
+   "Jazz"
+  ]
+ },
  "tomas prusa band": {
   "at": "2026-12-02",
   "fans": 0,
@@ -8400,6 +8436,13 @@
    "germany",
    "grindcore",
    "Anime"
+  ]
+ },
+ "trocha klidu": {
+  "at": "2026-12-29",
+  "fans": 44,
+  "tags": [
+   "Pop"
   ]
  },
  "trombenik": {
