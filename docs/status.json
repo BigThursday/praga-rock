@@ -2,7 +2,7 @@
  "baseline": "2026-11-02",
  "sources": [
   {
-   "count": 2096,
+   "count": 2100,
    "name": "GoOut",
    "ok": true
   },
@@ -52,5 +52,5 @@
    "ok": false
   }
  ],
- "updated": "2026-12-30T07:24+01:00"
+ "updated": "2026-12-30T17:59+01:00"
 }
