@@ -2,7 +2,7 @@
  "baseline": "2026-11-02",
  "sources": [
   {
-   "count": 2087,
+   "count": 2069,
    "name": "GoOut",
    "ok": true
   },
@@ -12,7 +12,7 @@
    "ok": false
   },
   {
-   "count": 312,
+   "count": 313,
    "name": "Songkick",
    "ok": true
   },
@@ -22,7 +22,7 @@
    "ok": false
   },
   {
-   "count": 30,
+   "count": 29,
    "name": "Futurum",
    "ok": true
   },
@@ -32,7 +32,7 @@
    "ok": true
   },
   {
-   "count": 43,
+   "count": 42,
    "name": "Rock Café",
    "ok": true
   },
@@ -42,7 +42,7 @@
    "ok": true
   },
   {
-   "count": 12,
+   "count": 11,
    "name": "Modrá Vopice",
    "ok": true
   },
@@ -52,5 +52,5 @@
    "ok": false
   }
  ],
- "updated": "2026-12-31T18:11+01:00"
+ "updated": "2027-01-01T00:36+01:00"
 }
