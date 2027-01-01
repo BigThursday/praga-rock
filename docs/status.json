@@ -2,7 +2,7 @@
  "baseline": "2026-11-02",
  "sources": [
   {
-   "count": 2070,
+   "count": 2057,
    "name": "GoOut",
    "ok": true
   },
@@ -37,9 +37,9 @@
    "ok": true
   },
   {
-   "count": 0,
+   "count": 32,
    "name": "Klub 007",
-   "ok": false
+   "ok": true
   },
   {
    "count": 11,
@@ -52,5 +52,5 @@
    "ok": false
   }
  ],
- "updated": "2027-01-01T18:24+01:00"
+ "updated": "2027-01-02T00:37+01:00"
 }
